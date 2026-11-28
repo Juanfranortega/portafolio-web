@@ -1,0 +1,20 @@
+.idx-section { padding-top: 56px; }
+.idx-h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; margin: 8px 0 18px; color: var(--text); }
+.idx-meta { color: var(--text-soft); margin-bottom: 26px; }
+.idx-meta p { margin: 0 0 6px; }
+.idx-meta strong { color: var(--text); }
+.idx-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); }
+.idx-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 760px; }
+.idx-table th { text-align: left; padding: 14px 16px; background: var(--surface-2); color: var(--text); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; border-bottom: 1px solid var(--border-strong); }
+.idx-table td { padding: 14px 16px; border-bottom: 1px solid var(--border); vertical-align: top; color: var(--text-soft); }
+.idx-table tbody tr:last-child td { border-bottom: none; }
+.idx-table tbody tr:hover td { background: var(--bg-soft); }
+.idx-num { color: var(--muted); width: 40px; }
+.idx-code { font-weight: 700; color: var(--primary-strong) !important; white-space: nowrap; }
+.idx-title { color: var(--text) !important; }
+.idx-link, .idx-file { color: var(--cyan); text-decoration: none; font-weight: 600; white-space: nowrap; }
+.idx-link:hover, .idx-file:hover { text-decoration: underline; }
+.idx-files .idx-file { display: block; margin-bottom: 6px; }
+.idx-files .idx-file:last-child { margin-bottom: 0; }
+.idx-files .idx-file { white-space: normal; }
+@media (max-width: 760px) { .idx-section { padding-top: 32px; } }
